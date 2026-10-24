@@ -1,0 +1,24 @@
+{
+  "candidates": [
+    "a",
+    "b",
+    "c"
+  ],
+  "comparisons": [
+    {
+      "winner": "a",
+      "loser": "b",
+      "count": 4
+    },
+    {
+      "winner": "b",
+      "loser": "c",
+      "count": 4
+    },
+    {
+      "winner": "c",
+      "loser": "a",
+      "count": 4
+    }
+  ]
+}

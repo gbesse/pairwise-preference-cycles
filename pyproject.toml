@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pairwise-preference-cycles"
+version = "0.1.0a1"
+description = "FR: Trouver les cycles de préférences et un classement optimal borné | EN: Find preference cycles and a bounded optimal ranking | ES: Encontrar ciclos de preferencias y una clasificación óptima acotada"
+requires-python = ">=3.11"
+license = "MIT"
+
+[project.scripts]
+pairwise-preference-cycles = "pairwise_preference_cycles.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["pairwise_preference_cycles*"]

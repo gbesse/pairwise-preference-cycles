@@ -1,0 +1,1 @@
+DESCRIPTION = {'fr': 'Trouver les cycles de préférences et un classement optimal borné', 'en': 'Find preference cycles and a bounded optimal ranking', 'es': 'Encontrar ciclos de preferencias y una clasificación óptima acotada'}
