@@ -71,4 +71,4 @@ Pruebas de dominio, casos límite e interfaz FR/EN/ES. CI prueba Python 3.11/3.1
 
 ## Sources / Fuentes
 
-- https://doi.org/10.2307/2002659
+- https://www.jstor.org/stable/20026529
