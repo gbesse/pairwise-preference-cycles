@@ -10,9 +10,13 @@ def run(data):
   a=c['winner'];b=c['loser'];n=integer(c.get('count',1),0,1000000)
   if a not in ids or b not in ids or a==b:raise ValueError('comparison')
   votes[a,b]=votes.get((a,b),0)+n
- ordered=sorted(ids);cycles=[];missing=[]
+ ordered=sorted(ids);cycles=[];missing=[];ties=[]
  for a,b in itertools.combinations(ordered,2):
-  if votes.get((a,b),0)+votes.get((b,a),0)==0:missing.append([a,b])
+  forward, reverse = votes.get((a,b),0), votes.get((b,a),0)
+  if forward + reverse == 0:
+   missing.append([a,b])
+  elif forward == reverse:
+   ties.append({'pair':[a,b],'votes_per_candidate':forward})
  def beats(a,b):return votes.get((a,b),0)>votes.get((b,a),0)
  for a,b,c in itertools.combinations(ordered,3):
   for cycle in ((a,b,c),(a,c,b)):
@@ -24,4 +28,4 @@ def run(data):
   elif loss==best:
    count+=1
    if len(solutions)<50:solutions.append(list(perm))
- return {'majority_three_cycles':cycles,'missing_pairs':missing,'minimum_disagreement_votes':best,'optimal_rankings':solutions,'optimal_ranking_count':count,'rankings_truncated':count>50,'model':'bounded_exact_kemeny_vote_disagreement_no_universal_model_quality_order'}
+ return {'majority_three_cycles':cycles,'missing_pairs':missing,'observed_ties':ties,'minimum_disagreement_votes':best,'optimal_rankings':solutions,'optimal_ranking_count':count,'rankings_truncated':count>50,'model':'bounded_exact_kemeny_vote_disagreement_no_universal_model_quality_order'}

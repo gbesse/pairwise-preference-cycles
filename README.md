@@ -72,3 +72,12 @@ Pruebas de dominio, casos límite e interfaz FR/EN/ES. CI prueba Python 3.11/3.1
 ## Sources / Fuentes
 
 - https://www.jstor.org/stable/20026529
+
+
+## Mise à jour / Update / Actualización
+
+Le rapport distingue une égalité appuyée par des votes d’une paire sans vote.
+
+Separate observed vote ties from missing pairwise comparisons. Zero-count rows remain missing.
+
+Separar empates con votos observados de comparaciones ausentes. Las filas con conteo cero siguen ausentes.
